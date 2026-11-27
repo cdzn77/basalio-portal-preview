@@ -1,0 +1,258 @@
+{
+  "version": "0.1.0-rc.3",
+  "packages": [
+    {
+      "file": "basalio-portal-free-0.1.0-rc.3.zip",
+      "sha256": "1b19a66c39e04acc045492712a87defafbd90404ad405f7e8860ff3d818a0450",
+      "files": [
+        {
+          "path": "basalio-portal-free/LICENSE",
+          "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+        },
+        {
+          "path": "basalio-portal-free/THIRD-PARTY-NOTICES.md",
+          "sha256": "8908256ea39c64a3d30e67e508dec05d7dbd546ed76dc3812a8fa5ffec7e5e55"
+        },
+        {
+          "path": "basalio-portal-free/assets/addon-notices.css",
+          "sha256": "e25e4ecae210619aefeb4429792ce8af5caa9bf330a2b30595aec40cfcb5cae7"
+        },
+        {
+          "path": "basalio-portal-free/assets/addon-notices.js",
+          "sha256": "cff3c83d58c645e51c7bbdc6e111dd747d6b785cbe1a968df45928654f1a02f8"
+        },
+        {
+          "path": "basalio-portal-free/assets/branding-admin.css",
+          "sha256": "c97d445e9dbd53cb95b9665c22578d6794e9ed469a793c4cbf56897249be2769"
+        },
+        {
+          "path": "basalio-portal-free/assets/branding-admin.js",
+          "sha256": "c65c1537d1458e528e4f99cff60db88cc1b3bde4a3cf1c205d9030ace87e38eb"
+        },
+        {
+          "path": "basalio-portal-free/assets/devlapse-accessibility.js",
+          "sha256": "c1e5e812a0f753bcdc8510a94b33526a16a406c6352f2b1c5ee0c8638fbe4e59"
+        },
+        {
+          "path": "basalio-portal-free/assets/login-branding.css",
+          "sha256": "f2bb9dcaab794bd2345db36888711db4f9764c97afdf8621919b95cce00df8c9"
+        },
+        {
+          "path": "basalio-portal-free/assets/portal.css",
+          "sha256": "a3622bd399732eb6e8643a4e161c6421518b9e60e1421e1a8705e63de34def29"
+        },
+        {
+          "path": "basalio-portal-free/basalio-portal-free.php",
+          "sha256": "24f93e86953128b3902843b419f4c98c16de68d79be96ce986930efae80864d0"
+        },
+        {
+          "path": "basalio-portal-free/includes/class-acknowledgments.php",
+          "sha256": "cd3b9ee2c21c5d747344beed7cc3c97f7eac690fd49945ad08f6f0b97f971456"
+        },
+        {
+          "path": "basalio-portal-free/includes/class-addons.php",
+          "sha256": "b2c458e9e36e359ab75cccdad86ad299620aa5c588279a721af8f6579505d628"
+        },
+        {
+          "path": "basalio-portal-free/includes/class-branding.php",
+          "sha256": "331bfb69aeb405f13af876568fd584f2d770804cb5bdf4257702ef507085584b"
+        },
+        {
+          "path": "basalio-portal-free/includes/class-portal.php",
+          "sha256": "5fa7294bf158b0a695d28cee7a098c6d36fda345abb5d6ac6d9588b36a1dde48"
+        },
+        {
+          "path": "basalio-portal-free/includes/class-view.php",
+          "sha256": "39a9e7579f52b8a8adad473bb2b4b200ccb88401e841d084a3dfd3548d1970c9"
+        },
+        {
+          "path": "basalio-portal-free/readme.txt",
+          "sha256": "4adbc2113d530fd55980349699670e3ad63daba324a9509d752db89feb00e2be"
+        }
+      ]
+    },
+    {
+      "file": "basalio-portal-0.1.0-rc.3.zip",
+      "sha256": "c85be086989198a0f9fce0d350fda0ea6d66f270272d9a96ff1cde8a7e789c6d",
+      "files": [
+        {
+          "path": "basalio-portal/LICENSE",
+          "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+        },
+        {
+          "path": "basalio-portal/THIRD-PARTY-NOTICES.md",
+          "sha256": "8908256ea39c64a3d30e67e508dec05d7dbd546ed76dc3812a8fa5ffec7e5e55"
+        },
+        {
+          "path": "basalio-portal/assets/invoice.css",
+          "sha256": "008119a0584a49cf6232a89a265a46d0513b49254b79e96c8c949013ea3c9777"
+        },
+        {
+          "path": "basalio-portal/assets/invoice.js",
+          "sha256": "e800b2811a3831bb4f371ed0bb4e1a963c16cba8bc80f24bc90dfc0719d979fa"
+        },
+        {
+          "path": "basalio-portal/assets/woocommerce.css",
+          "sha256": "d340dec2a5d9d8df9bee296b5a3801593d724514013ebd8051c2a23d8c229790"
+        },
+        {
+          "path": "basalio-portal/comments.php",
+          "sha256": "e58c6662622df5f9c7dde0f78a67daeb6ce4b5114ac2f408eb19396f5ae134f4"
+        },
+        {
+          "path": "basalio-portal/footer.php",
+          "sha256": "fe186b4c58e3f9739217531e07bdebb931156e1d666c064244132aa7ac072c22"
+        },
+        {
+          "path": "basalio-portal/functions.php",
+          "sha256": "d64202cf23868486bfe92fe9a824a5a6d04cb2a998b9a82a22a489475062cffa"
+        },
+        {
+          "path": "basalio-portal/header.php",
+          "sha256": "aac4522d7f5d3c6cda46cbdb8abe94c1662db3ea875051426558f0edbb4771da"
+        },
+        {
+          "path": "basalio-portal/index.php",
+          "sha256": "d3397f1b5a6625329c60372499dddfafd8ad83808d6dbc9e7cd3f53444eba49f"
+        },
+        {
+          "path": "basalio-portal/page.php",
+          "sha256": "bdbe22546bac64faf1792e22ce212c3ae85406bd217219613b9b2cae537e07e0"
+        },
+        {
+          "path": "basalio-portal/readme.txt",
+          "sha256": "f7f14d0955e30a7c4ebabdad439fcbef8817556d162bc8750f1e0761376d9322"
+        },
+        {
+          "path": "basalio-portal/screenshot.jpg",
+          "sha256": "def748705544c042eecff92fd93e95784fed8c6094f933f820b21f3ca95c7db4"
+        },
+        {
+          "path": "basalio-portal/style.css",
+          "sha256": "730aa72b491d69c12f2509d87a43ef3565d0f481e4e43064c6040ee379bf7fd4"
+        },
+        {
+          "path": "basalio-portal/template-portal.php",
+          "sha256": "22e45b6eb3d984292beb3ce8907b4f37df8fbc94b634db146bf8e9649df79bc0"
+        }
+      ]
+    }
+  ],
+  "third_party": {
+    "checked": "2026-11-27",
+    "plugins": [
+      {
+        "slug": "fluent-smtp",
+        "version": "2.4.5",
+        "file": "fluent-smtp.2.4.5.zip",
+        "download": "https://downloads.wordpress.org/plugin/fluent-smtp.2.4.5.zip",
+        "source": "https://wordpress.org/plugins/fluent-smtp/",
+        "sha256": "f495ffcf3c61c4f2b0e20af1092bae256e2a666b9453c8402eb621bc4e444f00",
+        "bytes": 2533551,
+        "requires": "6.5",
+        "requires_php": "7.4",
+        "tested": "7.1.5",
+        "last_updated": "2026-11-04 1:09pm GMT",
+        "active_installs": 700000
+      },
+      {
+        "slug": "woocommerce",
+        "version": "11.3.1",
+        "file": "woocommerce.11.3.1.zip",
+        "download": "https://downloads.wordpress.org/plugin/woocommerce.11.3.1.zip",
+        "source": "https://wordpress.org/plugins/woocommerce/",
+        "sha256": "1502600c738840f7f9ebfa2f11e1aaff087221a5fc5a2006c51be2d874ae2a09",
+        "bytes": 16571302,
+        "requires": "7.0",
+        "requires_php": "7.4",
+        "tested": "7.1.5",
+        "last_updated": "2026-11-19 5:28pm GMT",
+        "active_installs": 7000000
+      },
+      {
+        "slug": "woocommerce-gateway-stripe",
+        "version": "11.2.0",
+        "file": "woocommerce-gateway-stripe.11.2.0.zip",
+        "download": "https://downloads.wordpress.org/plugin/woocommerce-gateway-stripe.11.2.0.zip",
+        "source": "https://wordpress.org/plugins/woocommerce-gateway-stripe/",
+        "sha256": "98703e4529bd0fe3238a1b3707a357f5611147c29c3b7525ca1e84ef52b4a4cf",
+        "bytes": 1613311,
+        "requires": "6.9",
+        "requires_php": "7.4",
+        "tested": "7.1.5",
+        "last_updated": "2026-11-10 11:39am GMT",
+        "active_installs": 700000
+      },
+      {
+        "slug": "devlapse-time-logging",
+        "version": "1.0.0",
+        "file": "devlapse-time-logging.1.0.0.zip",
+        "download": "https://downloads.wordpress.org/plugin/devlapse-time-logging.1.0.0.zip",
+        "source": "https://wordpress.org/plugins/devlapse-time-logging/",
+        "sha256": "c7554559a2f8b4bcfb280519e27c0843f97a6b7b37cb84e8052947bf6edd8a6b",
+        "bytes": 45445,
+        "requires": "6.5",
+        "requires_php": "7.4",
+        "tested": "7.1.5",
+        "last_updated": "2026-09-30 10:30am GMT",
+        "active_installs": 0
+      },
+      {
+        "slug": "easy-invoice",
+        "version": "2.4.10",
+        "file": "easy-invoice.2.4.10.zip",
+        "download": "https://downloads.wordpress.org/plugin/easy-invoice.2.4.10.zip",
+        "source": "https://wordpress.org/plugins/easy-invoice/",
+        "sha256": "25c46dcf291b1f0e0d506ebc9b9d6d02a84240b9cd689b64e280326d95a886b2",
+        "bytes": 6339395,
+        "requires": "6.0",
+        "requires_php": "7.4",
+        "tested": "7.1.5",
+        "last_updated": "2026-11-22 11:11am GMT",
+        "active_installs": 600
+      },
+      {
+        "slug": "wp-webhooks",
+        "version": "3.5.1",
+        "file": "wp-webhooks.3.5.1.zip",
+        "download": "https://downloads.wordpress.org/plugin/wp-webhooks.3.5.1.zip",
+        "source": "https://wordpress.org/plugins/wp-webhooks/",
+        "sha256": "3bf5345a1dfc6c100ea51393df5810ce32f6883192dc21869959e01398e5bc09",
+        "bytes": 1766465,
+        "requires": "4.7",
+        "requires_php": false,
+        "tested": "7.1.5",
+        "last_updated": "2026-11-19 1:51pm GMT",
+        "active_installs": 20000
+      },
+      {
+        "slug": "contact-form-7",
+        "version": "6.2.6",
+        "file": "contact-form-7.6.2.6.zip",
+        "download": "https://downloads.wordpress.org/plugin/contact-form-7.6.2.6.zip",
+        "source": "https://wordpress.org/plugins/contact-form-7/",
+        "sha256": "888061ac9498860ea6576ef1f82548e2ecbf55bb8dfaa0631f16149605d1247a",
+        "bytes": 415114,
+        "requires": "7.1",
+        "requires_php": "8.3",
+        "tested": "7.2",
+        "last_updated": "2026-11-23 2:28am GMT",
+        "active_installs": 10000000
+      },
+      {
+        "slug": "flamingo",
+        "version": "2.6.4",
+        "file": "flamingo.2.6.4.zip",
+        "download": "https://downloads.wordpress.org/plugin/flamingo.2.6.4.zip",
+        "source": "https://wordpress.org/plugins/flamingo/",
+        "sha256": "5b589e6ee143bf42cb01542b7aa65364c0e3aa59877ee6a9a514858738a1600e",
+        "bytes": 36195,
+        "requires": "6.7",
+        "requires_php": "7.4",
+        "tested": "7.1.5",
+        "last_updated": "2026-08-18 9:20am GMT",
+        "active_installs": 800000
+      }
+    ]
+  }
+}
